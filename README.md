@@ -1,0 +1,1 @@
+Reads SSH tunnel NDJSON records piped from the clipboard, infers deterministically sorted field types, and prints a unified diff.
